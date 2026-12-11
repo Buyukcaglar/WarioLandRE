@@ -4,7 +4,7 @@ Wario Land RE (Reimagined) gives *Wario Land: Super Mario Land 3* a full Game Bo
 
 The opening chase, file selection, Wario’s transformations, bosses, treasure room, bonus games and all six endings have color artwork. Look for the diagonal **RE** badge on the wooden title sign.
 
-[Download the v1.0 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.0/Wario-Land-RE-v1.0.zip)
+[Download the v1.1 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.1/Wario-Land-RE-v1.1.zip)
 
 ## Screenshots
 
@@ -18,6 +18,10 @@ Captured from v1.0 at the original 160 × 144 resolution.
 | :---: | :---: |
 | ![Mt. Teapot and its waterfall](screenshots/mt-teapot.png) | ![The purple skull atop Syrup Castle](screenshots/syrup-castle.png) |
 
+## Changes in v1.1
+
+Hidden item boxes now blend into the palm fronds and water reflections at Rice Beach, the cave crystals in Courses 16, 19 and 26, and the forest leaves in Courses 31 and 37. The scenery stays in place while a bumped box rises. All 91 hidden boxes were checked against the original game for their reveal and reward.
+
 ## How to play
 
 1. Start with a clean 524,288-byte dump of your own *Wario Land: Super Mario Land 3* (World) Game Boy cartridge. Check its SHA-256 against the value below.
@@ -29,7 +33,7 @@ Captured from v1.0 at the original 160 × 144 resolution.
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original Game Boy ROM (World) | 524,288 | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| IPS patch | 575,104 | `f6f50ab1e4d5c0997793b4d27b5f2a7df675819ec79dbf539c4cfe045afdfeb3` |
-| Patched Game Boy Color ROM | 2,097,152 | `9fb9622ad18bf37a2f07edebeee50cc286f1e7c6f91499b5200f7595aeeb1f07` |
+| IPS patch | 575,139 | `d7a4b94ac69a21c1b4fbc0bdde7ef57942b1d2504728558aad059a4ed2d5d3c6` |
+| Patched Game Boy Color ROM | 2,097,152 | `aee217192c7d637f8abb54b869149bd03637e2ea01a0cacf08eb66b1bd3c02f0` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
