@@ -6,6 +6,18 @@ The opening chase, file selection, Wario’s transformations, bosses, treasure r
 
 [Download the v1.0 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.0/Wario-Land-RE-v1.0.zip)
 
+## Screenshots
+
+Captured from v1.0 at the original 160 × 144 resolution.
+
+| Title screen | File select | Rice Beach |
+| :---: | :---: | :---: |
+| ![Wario and the RE title sign](screenshots/title.png) | ![The three save-file pipes](screenshots/file-select.png) | ![Wario on the shore at Rice Beach](screenshots/rice-beach.png) |
+
+| Mt. Teapot | Syrup Castle |
+| :---: | :---: |
+| ![Mt. Teapot and its waterfall](screenshots/mt-teapot.png) | ![The purple skull atop Syrup Castle](screenshots/syrup-castle.png) |
+
 ## How to play
 
 1. Start with a clean 524,288-byte dump of your own *Wario Land: Super Mario Land 3* (World) Game Boy cartridge. Check its SHA-256 against the value below.
@@ -21,15 +33,3 @@ The opening chase, file selection, Wario’s transformations, bosses, treasure r
 | Patched Game Boy Color ROM | 2,097,152 | `9fb9622ad18bf37a2f07edebeee50cc286f1e7c6f91499b5200f7595aeeb1f07` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
-
-## Screenshots
-
-Captured from v1.0 at the original 160 × 144 resolution.
-
-| Title screen | File select | Rice Beach |
-| :---: | :---: | :---: |
-| ![Wario and the RE title sign](screenshots/title.png) | ![The three save-file pipes](screenshots/file-select.png) | ![Wario on the shore at Rice Beach](screenshots/rice-beach.png) |
-
-| Mt. Teapot | Syrup Castle |
-| :---: | :---: |
-| ![Mt. Teapot and its waterfall](screenshots/mt-teapot.png) | ![The purple skull atop Syrup Castle](screenshots/syrup-castle.png) |
