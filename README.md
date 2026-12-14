@@ -24,6 +24,8 @@ Captured from v1.2 at the original 160 × 144 resolution.
 
 ## What’s new in v1.2
 
+**Updated v1.2 download** · The new patch fixes purple and green pixels on Wario’s face and gloves, the extra arm on ladders and the camera jitter on the moving platform in Course 4. The Heart Game targets now use their course colors, and waves roll past both bonus doors.
+
 - **Rice Beach.** Gulls circle and cross paths in the opening and along the coast. At both tides, the water and distant islands scroll at different speeds. You can see the moving scenery between barrels and around coins.
 - **Beyond the beach.** Layered mountains, forest canopies and clouds give distant scenery depth as Wario moves. Crystals glint, leaves stir and torch flames flicker.
 - **Maps and menus.** The file-select curtains sway, waves move around Kitchen Island and water ripples behind the bonus-game pier.
@@ -39,21 +41,21 @@ Hidden item boxes now blend into the palm fronds and water reflections at Rice B
 2. Extract the ZIP and use an IPS patcher to apply `Wario Land RE.ips` to a copy of that clean dump.
 3. Save the 4 MiB result as `Wario Land RE.gbc` and open it in Game Boy Color mode.
 
-**Upgrading from v1.0 or v1.1?** Back up your save and apply v1.2 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
+**Already playing an earlier build, including v1.2?** Back up your save and apply v1.2 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
 
 ## File verification
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original Game Boy ROM (World) | 524,288 | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| IPS patch | 2,409,372 | `ebbd2c737ed98d7c5e2abdb15dcfb15b888c8d10245923d56f36c01610d193a2` |
-| Patched Game Boy Color ROM | 4,194,304 | `94644d7df9fdf1d390f1dae0139ecca24331fa13b2c509584e55ec3ebc516d96` |
+| IPS patch | 2,410,870 | `f16a34822de151812ab7ce4ac8aeba1592c73f2e88d72bfed2d444f1a7abbbbf` |
+| Patched Game Boy Color ROM | 4,194,304 | `9322bb17319fdd8df713557fac4ba560caf4048b45aef76f81ee6aef805571ab` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
 
 ## Compatibility
 
-Tested in Gambatte and mGBA. Physical hardware remains unverified. In busy scenes, small details in the distant palms can simplify around barrels and coins to keep sprites visible.
+Tested in Gambatte and mGBA. Physical hardware remains unverified. In busy scenes, small details in the distant palms can simplify around barrels and coins to keep sprites visible. During the six-bag payment, the Genie’s eye highlights use a pale blue from the background palette.
 
 ## Credits
 
