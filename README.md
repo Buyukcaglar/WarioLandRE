@@ -1,14 +1,14 @@
 # Wario Land RE
 
-Wario Land RE (Reimagined) brings *Wario Land: Super Mario Land 3* to Game Boy Color with new artwork across all 40 courses and seven regions. Gulls circle above Rice Beach, water spills from Mt. Teapot, and a purple skull crowns the brick towers of Syrup Castle. The original course layouts, controls and music are intact.
+Wario Land RE (Reimagined) brings *Wario Land: Super Mario Land 3* to Game Boy Color with new artwork across all 40 courses and seven regions. Gulls circle above Rice Beach, water spills from Mt. Teapot, and lightning strikes over the skull at Syrup Castle. The game keeps its original course layouts, controls and music.
 
 The opening chase, file selection, Wario’s transformations, boss fights, treasure room, bonus games and all six endings have color artwork. Look for the diagonal **RE** badge on the wooden title sign.
 
-[Download the v1.2 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.2/Wario-Land-RE-v1.2.zip)
+[Download the v1.3 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.3/Wario-Land-RE-v1.3.zip)
 
 ## Screenshots
 
-Captured from v1.2 at the original 160 × 144 resolution.
+Captured from v1.3 at the original 160 × 144 resolution.
 
 | Title screen | File select | Rice Beach |
 | :---: | :---: | :---: |
@@ -20,11 +20,20 @@ Captured from v1.2 at the original 160 × 144 resolution.
 
 | Stove Canyon | Parsley Woods | Syrup Castle |
 | :---: | :---: | :---: |
-| ![A lava pool beneath the orange sky](screenshots/stove-canyon.png) | ![Wario under the forest canopy](screenshots/parsley-woods.png) | ![The purple skull above the castle gates](screenshots/syrup-castle.png) |
+| ![A lava pool beneath the orange sky](screenshots/stove-canyon.png) | ![Wario under the forest canopy](screenshots/parsley-woods.png) | ![Lightning over the skull at Syrup Castle](screenshots/syrup-castle.png) |
 
-## What’s new in v1.2
+## What’s new in v1.3
 
-**Updated v1.2 download** · The new patch fixes purple and green pixels on Wario’s face and gloves, the extra arm on ladders and the camera jitter on the moving platform in Course 4. The Heart Game targets now use their course colors, and waves roll past both bonus doors.
+- **Syrup Castle.** Lightning forks across a dark sky and thunder sounds over the map music. The castle and water light up with each strike. Four treetops now keep their foliage colors where they meet the castle steps and the water.
+- **Wario’s face.** His nose now keeps its pink color in the opening, on both figures at file select, on the maps and during play. The jump and boat landing no longer pick up stray purple pixels under his chin.
+- **Mt. Teapot.** The peaks and nearer ridge in Course 10 stay aligned when Wario turns around.
+- **Rice Beach.** Adjusted the outlines of Wario’s gloves so more distant palm details stay visible when he carries a coin through a busy scene.
+
+**Flashing lights** occur on the Syrup Castle map.
+
+## Changes in v1.2
+
+Version 1.2 fixed purple and green pixels on Wario’s face and gloves, the extra arm on ladders and the camera jitter on the moving platform in Course 4. The Heart Game targets now use their course colors, and waves roll past both bonus doors.
 
 - **Rice Beach.** Gulls circle and cross paths in the opening and along the coast. At both tides, the water and distant islands scroll at different speeds. You can see the moving scenery between barrels and around coins.
 - **Beyond the beach.** Layered mountains, forest canopies and clouds give distant scenery depth as Wario moves. Crystals glint, leaves stir and torch flames flicker.
@@ -41,21 +50,21 @@ Hidden item boxes now blend into the palm fronds and water reflections at Rice B
 2. Extract the ZIP and use an IPS patcher to apply `Wario Land RE.ips` to a copy of that clean dump.
 3. Save the 4 MiB result as `Wario Land RE.gbc` and open it in Game Boy Color mode.
 
-**Already playing an earlier build, including v1.2?** Back up your save and apply v1.2 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
+**Upgrading from an earlier version?** Back up your save and apply v1.3 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
 
 ## File verification
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original Game Boy ROM (World) | 524,288 | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| IPS patch | 2,410,870 | `f16a34822de151812ab7ce4ac8aeba1592c73f2e88d72bfed2d444f1a7abbbbf` |
-| Patched Game Boy Color ROM | 4,194,304 | `9322bb17319fdd8df713557fac4ba560caf4048b45aef76f81ee6aef805571ab` |
+| IPS patch | 2,424,180 | `2782f1ead98ac0f60b04eac6417e279eb1164aff4674cea6ae5e80a4fed0b369` |
+| Patched Game Boy Color ROM | 4,194,304 | `ca82c447d219dd2b2a6fcd5a593541c996fc50987b227f8106c8107c78a80e27` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
 
 ## Compatibility
 
-Tested in Gambatte and mGBA. Physical hardware remains unverified. In busy scenes, small details in the distant palms can simplify around barrels and coins to keep sprites visible. During the six-bag payment, the Genie’s eye highlights use a pale blue from the background palette.
+Tested in Gambatte and mGBA. In busy scenes, small details in the distant palms can simplify around barrels and coins to keep sprites visible. During the six-bag payment, the Genie’s eye highlights use a pale blue from the background palette.
 
 ## Credits
 
