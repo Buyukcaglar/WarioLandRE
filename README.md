@@ -24,6 +24,7 @@ Captured from v1.3 at the original 160 × 144 resolution.
 
 ## What’s new in v1.3
 
+- **Status bar.** Restored the blinking cursor in the status bar editor. Pause during a course and press Select 16 times. Hold B and press Left or Right to move, or Up or Down to change a digit.
 - **Syrup Castle.** Lightning forks across a dark sky and thunder sounds over the map music. The castle and water light up with each strike. Four treetops now keep their foliage colors where they meet the castle steps and the water.
 - **Wario’s face.** His nose now keeps its pink color in the opening, on both figures at file select, on the maps and during play. The jump and boat landing no longer pick up stray purple pixels under his chin.
 - **Mt. Teapot.** The peaks and nearer ridge in Course 10 stay aligned when Wario turns around.
@@ -57,8 +58,8 @@ Hidden item boxes now blend into the palm fronds and water reflections at Rice B
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original Game Boy ROM (World) | 524,288 | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| IPS patch | 2,424,180 | `2782f1ead98ac0f60b04eac6417e279eb1164aff4674cea6ae5e80a4fed0b369` |
-| Patched Game Boy Color ROM | 4,194,304 | `ca82c447d219dd2b2a6fcd5a593541c996fc50987b227f8106c8107c78a80e27` |
+| IPS patch | 2,424,402 | `e310fd721c6c84ab7553b3a6860c565212434922d96758c1f6787c0f6530a4f0` |
+| Patched Game Boy Color ROM | 4,194,304 | `1f1593f161a4d1b65e196b4bd94be3ebbe3c7daf201fbf5a48cd5bfcc84fa769` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
 
