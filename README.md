@@ -4,7 +4,12 @@ Wario Land RE (Reimagined) brings *Wario Land: Super Mario Land 3* to Game Boy C
 
 The opening chase, file selection, Wario’s transformations, boss fights, treasure room, bonus games and all six endings have color artwork. Look for the diagonal **RE** badge on the wooden title sign.
 
-[Download the v1.3 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.3/Wario-Land-RE-v1.3.zip)
+[Download the v1.4 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.4/Wario-Land-RE-v1.4.zip)
+
+## Changes in v1.4
+
+- Wario's nose now matches its gameplay pink throughout the treasure room, with all four hats and in both directions.
+- Removed stray purple shading from his arms and gloves when he crouches to throw treasure, counts coins, shrugs, folds his arms or blinks.
 
 ## Screenshots
 
@@ -51,15 +56,15 @@ Hidden item boxes now blend into the palm fronds and water reflections at Rice B
 2. Extract the ZIP and use an IPS patcher to apply `Wario Land RE.ips` to a copy of that clean dump.
 3. Save the 4 MiB result as `Wario Land RE.gbc` and open it in Game Boy Color mode.
 
-**Upgrading from an earlier version?** Back up your save and apply v1.3 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
+**Upgrading from an earlier version?** Back up your save and apply v1.4 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
 
 ## File verification
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original Game Boy ROM (World) | 524,288 | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| IPS patch | 2,424,402 | `e310fd721c6c84ab7553b3a6860c565212434922d96758c1f6787c0f6530a4f0` |
-| Patched Game Boy Color ROM | 4,194,304 | `1f1593f161a4d1b65e196b4bd94be3ebbe3c7daf201fbf5a48cd5bfcc84fa769` |
+| IPS patch | 2,424,530 | `a136d3c038b02da955e58056c57409d0e54a9c4782fcb5e6785da8f244367483` |
+| Patched Game Boy Color ROM | 4,194,304 | `3a0bc867521c5523a1717e19aa3369f500dcfc46fb52412342968a3238bf3dac` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
 
