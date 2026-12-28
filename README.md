@@ -4,7 +4,18 @@ Wario Land RE (Reimagined) brings *Wario Land: Super Mario Land 3* to Game Boy C
 
 The opening chase, file selection, Wario’s transformations, boss fights, treasure room, bonus games and all six endings have color artwork. Look for the diagonal **RE** badge on the wooden title sign.
 
-[Download the v1.4 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.4/Wario-Land-RE-v1.4.zip)
+[Download the v1.5 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.5/Wario-Land-RE-v1.5.zip)
+
+## Changes in v1.5
+
+Course markers and route dots now preserve the scenery beneath them on all seven area maps. The scenery stays in place as paths open and when you return to a map.
+
+- **Rice Beach** has smoother low-tide shading. Barrels and shorelines stay visible around markers, and waves roll beneath the paths.
+- **Mt. Teapot and Stove Canyon** retain their map details when you find a secret exit late. The lid and flag stay in place on Mt. Teapot, and the boss emblem remains visible in Stove Canyon.
+- **Sherbet Land** keeps snowy ridges and cave edges visible around course markers.
+- **Parsley Woods** has clearer foliage, carts and dock edges before and after the lake drains.
+- **Syrup Castle** has cleaner shorelines, steps and walls through both tower collapses.
+- **SS Tea Cup** has a shaded wooden hull, a carved bow and a brighter wake. Waves move through the gaps beneath all three sails.
 
 ## Changes in v1.4
 
@@ -56,15 +67,15 @@ Hidden item boxes now blend into the palm fronds and water reflections at Rice B
 2. Extract the ZIP and use an IPS patcher to apply `Wario Land RE.ips` to a copy of that clean dump.
 3. Save the 4 MiB result as `Wario Land RE.gbc` and open it in Game Boy Color mode.
 
-**Upgrading from an earlier version?** Back up your save and apply v1.4 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
+**Upgrading from an earlier version?** Back up your save and apply v1.5 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
 
 ## File verification
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original Game Boy ROM (World) | 524,288 | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| IPS patch | 2,424,530 | `a136d3c038b02da955e58056c57409d0e54a9c4782fcb5e6785da8f244367483` |
-| Patched Game Boy Color ROM | 4,194,304 | `3a0bc867521c5523a1717e19aa3369f500dcfc46fb52412342968a3238bf3dac` |
+| IPS patch | 2,430,729 | `94dcd9a438129049a2a9daa6720bbdec82f367d1b82548b634f47ce374934ad3` |
+| Patched Game Boy Color ROM | 4,194,304 | `9c8510619fa386ce5f43973819a81ebcde34d5db8a1fe8603d3c749291f7707d` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
 
