@@ -4,7 +4,14 @@ Wario Land RE (Reimagined) brings *Wario Land: Super Mario Land 3* to Game Boy C
 
 The opening chase, file selection, Wario’s transformations, boss fights, treasure room, bonus games and all six endings have color artwork. Look for the diagonal **RE** badge on the wooden title sign.
 
-[Download the v1.5 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.5/Wario-Land-RE-v1.5.zip)
+[Download the v1.6 IPS patch and readme](https://github.com/Buyukcaglar/WarioLandRE/releases/download/v1.6/Wario-Land-RE-v1.6.zip)
+
+## Changes in v1.6
+
+- Hearts and Garlic, Bull, Jet and Dragon Pots now show their own colors as they pop out of item boxes. Course 1 keeps its original colors.
+- Wario's yellow shirt and skin tones now show on the Kitchen Island map and all seven area maps.
+- Corrected the colors of Wario's arms and gloves on File Select, when he stands or crouches, and in rooms with treasure chests.
+- Fixed glove colors in the Stove Canyon and Genie boss rooms. The backgrounds keep their v1.5 timing during the coin shower and the Genie fight.
 
 ## Changes in v1.5
 
@@ -67,15 +74,15 @@ Hidden item boxes now blend into the palm fronds and water reflections at Rice B
 2. Extract the ZIP and use an IPS patcher to apply `Wario Land RE.ips` to a copy of that clean dump.
 3. Save the 4 MiB result as `Wario Land RE.gbc` and open it in Game Boy Color mode.
 
-**Upgrading from an earlier version?** Back up your save and apply v1.5 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
+**Upgrading from an earlier version?** Back up your save and apply v1.6 to a fresh copy of the original game. Avoid stacking patches or loading an older emulator save state.
 
 ## File verification
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Original Game Boy ROM (World) | 524,288 | `ac1682f17abcf590311a233289ee325214c2d71ab3a5aa175004002d85075e56` |
-| IPS patch | 2,430,729 | `94dcd9a438129049a2a9daa6720bbdec82f367d1b82548b634f47ce374934ad3` |
-| Patched Game Boy Color ROM | 4,194,304 | `9c8510619fa386ce5f43973819a81ebcde34d5db8a1fe8603d3c749291f7707d` |
+| IPS patch | 2,434,720 | `602332a6ac9bb646e2b511242c2eec21ebb3f2543aab0077932449f1ea75d52c` |
+| Patched Game Boy Color ROM | 4,194,304 | `8bbb10c4112f62a8206f659eed6d7bc923c935e7d8cde4a53223b9412c947b8b` |
 
 The original cartridge dump also matches CRC32 `40BE3889` and SHA-1 `ae65800302438e37a99e623a71d1c954d73c843e`.
 
